@@ -77,15 +77,16 @@ export function App(): React.JSX.Element {
       <main className="container">
         <section className="hero-card" aria-labelledby="hero-heading">
           <div>
-            <p className="eyebrow">{`${profile.domainLabel} · ${profile.institution}`}</p>
             <h1 id="hero-heading" className="hero-title">
               {profile.name}
             </h1>
-            <p className="hero-subtitle">{profile.coreIdentity}</p>
+            <p className="hero-subtitle">
+              {`BSc (Hons) in AI Undergraduate · ${profile.institution}`}
+            </p>
             <div className="meta-row">
-              <span className="meta-chip">{profile.degree}</span>
-              <span className="meta-chip accent">{profile.organization}</span>
-              <span className="meta-chip">{profile.location}</span>
+              <span className="meta-chip accent">Machine Intelligence</span>
+              <span className="meta-chip">Intelligent Systems</span>
+              <span className="meta-chip">Computational Intelligence</span>
             </div>
           </div>
           <div aria-hidden="true">

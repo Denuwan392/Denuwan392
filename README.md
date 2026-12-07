@@ -3,7 +3,7 @@
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/dark/hero.svg">
-    <img src="./assets/light/hero.svg" alt="Denuwan Wijesinghe — Understanding and building intelligent machines. BSc (Hons) in Artificial Intelligence, University of Moratuwa. WIWIS.AI, Sri Lanka." width="100%">
+    <img src="./assets/light/hero.svg" alt="Denuwan Wijesinghe — BSc (Hons) in AI Undergraduate, University of Moratuwa. Machine Intelligence, Intelligent Systems, Computational Intelligence." width="100%">
   </picture>
 </p>
 

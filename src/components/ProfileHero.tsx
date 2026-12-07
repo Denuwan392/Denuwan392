@@ -2,7 +2,6 @@ import React from 'react';
 import type { ProfileData } from '../data/profile.js';
 import type { Theme } from '../design/themes.js';
 import { FONT_FAMILIES, typography } from '../design/typography.js';
-import { estimateTextWidth } from '../utils/textWrap.js';
 
 export interface ProfileHeroProps {
   profile: ProfileData;
@@ -12,28 +11,18 @@ export interface ProfileHeroProps {
 export function ProfileHero({ profile, theme }: ProfileHeroProps): React.JSX.Element {
   const c = theme.colors;
   const width = 820;
-  const height = 252;
-
-  const chipStyle = { ...typography.heroMeta, fontSize: 11 };
-  const degreeW = Math.ceil(estimateTextWidth(profile.degree, chipStyle) + 22);
-  const orgW = Math.ceil(estimateTextWidth(profile.organization, { ...chipStyle, fontWeight: 600 }) + 22);
-  const locW = Math.ceil(estimateTextWidth(profile.location, chipStyle) + 22);
-  const chipGap = 8;
-
-  const chip1X = 0;
-  const chip2X = chip1X + degreeW + chipGap;
-  const chip3X = chip2X + orgW + chipGap;
+  const height = 228;
 
   // Abstract state-space / multi-agent coordination lattice (right panel)
   const nodes = [
-    { x: 604, y: 60, r: 5.5, label: 's₀', highlight: false },
-    { x: 682, y: 42, r: 6, label: 'π₁', highlight: true },
-    { x: 758, y: 76, r: 5.5, label: 'π₂', highlight: false },
-    { x: 582, y: 142, r: 5, label: 'a₁', highlight: false },
-    { x: 680, y: 124, r: 10.5, label: 'M', highlight: true, core: true },
-    { x: 766, y: 162, r: 6, label: 's*', highlight: true },
-    { x: 642, y: 200, r: 5.5, label: 'π₃', highlight: false },
-    { x: 722, y: 206, r: 5, label: 'a₂', highlight: false },
+    { x: 604, y: 52, r: 5.5, label: 's₀', highlight: false },
+    { x: 682, y: 36, r: 6, label: 'π₁', highlight: true },
+    { x: 758, y: 68, r: 5.5, label: 'π₂', highlight: false },
+    { x: 582, y: 130, r: 5, label: 'a₁', highlight: false },
+    { x: 680, y: 114, r: 10.5, label: 'M', highlight: true, core: true },
+    { x: 766, y: 150, r: 6, label: 's*', highlight: true },
+    { x: 642, y: 186, r: 5.5, label: 'π₃', highlight: false },
+    { x: 722, y: 192, r: 5, label: 'a₂', highlight: false },
   ];
 
   return (
@@ -43,9 +32,9 @@ export function ProfileHero({ profile, theme }: ProfileHeroProps): React.JSX.Ele
       role="img"
       aria-labelledby="hero-title hero-desc"
     >
-      <title id="hero-title">{`${profile.name} — ${profile.coreIdentity}`}</title>
+      <title id="hero-title">{`${profile.name} — BSc (Hons) in AI Undergraduate, ${profile.institution}`}</title>
       <desc id="hero-desc">
-        {`${profile.degree}, ${profile.institution}. Current organization: ${profile.organization}, ${profile.location}.`}
+        {`BSc (Hons) in AI Undergraduate at ${profile.institution}. Machine Intelligence, Intelligent Systems, and Computational Intelligence.`}
       </desc>
 
       <rect
@@ -61,34 +50,34 @@ export function ProfileHero({ profile, theme }: ProfileHeroProps): React.JSX.Ele
 
       {/* Subtle architectural grid lines in the right computational field */}
       <g stroke={c.gridLine} strokeWidth={1}>
-        <line x1={548} y1={22} x2={548} y2={230} />
-        <line x1={614} y1={22} x2={614} y2={230} />
-        <line x1={680} y1={22} x2={680} y2={230} />
-        <line x1={746} y1={22} x2={746} y2={230} />
-        <line x1={548} y1={62} x2={794} y2={62} />
-        <line x1={548} y1={124} x2={794} y2={124} />
-        <line x1={548} y1={186} x2={794} y2={186} />
+        <line x1={548} y1={20} x2={548} y2={208} />
+        <line x1={614} y1={20} x2={614} y2={208} />
+        <line x1={680} y1={20} x2={680} y2={208} />
+        <line x1={746} y1={20} x2={746} y2={208} />
+        <line x1={548} y1={56} x2={794} y2={56} />
+        <line x1={548} y1={114} x2={794} y2={114} />
+        <line x1={548} y1={172} x2={794} y2={172} />
       </g>
 
       {/* Concentric state-space reference rings */}
       <g fill="none" stroke={c.borderSubtle} strokeWidth={1}>
-        <circle cx={680} cy={124} r={52} strokeDasharray="3 4" />
-        <circle cx={680} cy={124} r={92} />
+        <circle cx={680} cy={114} r={48} strokeDasharray="3 4" />
+        <circle cx={680} cy={114} r={86} />
       </g>
 
       {/* Graph edges */}
       <g fill="none" stroke={c.border} strokeWidth={1.35}>
-        <path d="M 604 60 L 682 42 L 758 76 L 766 162 L 722 206 L 642 200 L 582 142 Z" />
-        <line x1={604} y1={60} x2={680} y2={124} />
-        <line x1={758} y1={76} x2={680} y2={124} />
-        <line x1={582} y1={142} x2={680} y2={124} />
-        <line x1={642} y1={200} x2={680} y2={124} />
-        <line x1={722} y1={206} x2={680} y2={124} />
+        <path d="M 604 52 L 682 36 L 758 68 L 766 150 L 722 192 L 642 186 L 582 130 Z" />
+        <line x1={604} y1={52} x2={680} y2={114} />
+        <line x1={758} y1={68} x2={680} y2={114} />
+        <line x1={582} y1={130} x2={680} y2={114} />
+        <line x1={642} y1={186} x2={680} y2={114} />
+        <line x1={722} y1={192} x2={680} y2={114} />
       </g>
 
       {/* Highlighted coordination trajectory */}
       <path
-        d="M 604 60 L 682 42 L 680 124 L 766 162"
+        d="M 604 52 L 682 36 L 680 114 L 766 150"
         fill="none"
         stroke={c.primaryAccent}
         strokeWidth={1.9}
@@ -96,7 +85,7 @@ export function ProfileHero({ profile, theme }: ProfileHeroProps): React.JSX.Ele
         strokeLinejoin="round"
       />
       <path
-        d="M 680 124 L 758 76"
+        d="M 680 114 L 758 68"
         fill="none"
         stroke={c.achievementAccent}
         strokeWidth={1.4}
@@ -107,7 +96,7 @@ export function ProfileHero({ profile, theme }: ProfileHeroProps): React.JSX.Ele
       {nodes.map((node) => (
         <g key={node.label}>
           {node.core ? (
-            <circle cx={node.x} cy={node.y} r={16} fill={c.primaryAccentSubtle} opacity={0.85} />
+            <circle cx={node.x} cy={node.y} r={15} fill={c.primaryAccentSubtle} opacity={0.85} />
           ) : null}
           <circle
             cx={node.x}
@@ -118,7 +107,7 @@ export function ProfileHero({ profile, theme }: ProfileHeroProps): React.JSX.Ele
             strokeWidth={node.core ? 2 : 1.75}
           />
           <text
-            x={node.x + (node.core ? 15 : 9)}
+            x={node.x + (node.core ? 14 : 9)}
             y={node.y - 7}
             fontFamily={FONT_FAMILIES.mono}
             fontSize={9.5}
@@ -131,24 +120,12 @@ export function ProfileHero({ profile, theme }: ProfileHeroProps): React.JSX.Ele
       ))}
 
       {/* Left Swiss accent spine */}
-      <rect x={28} y={34} width={3.5} height={184} rx={1.75} fill={c.primaryAccent} />
+      <rect x={28} y={36} width={3.5} height={156} rx={1.75} fill={c.primaryAccent} />
 
-      {/* Editorial typography block */}
+      {/* Clean editorial typography block */}
       <text
         x={46}
-        y={52}
-        fontFamily={typography.heroEyebrow.fontFamily}
-        fontSize={12.5}
-        fontWeight={typography.heroEyebrow.fontWeight}
-        letterSpacing={typography.heroEyebrow.letterSpacing}
-        fill={c.primaryAccent}
-      >
-        {`${profile.domainLabel} · ${profile.institution.toUpperCase()}`}
-      </text>
-
-      <text
-        x={44}
-        y={104}
+        y={80}
         fontFamily={typography.heroTitle.fontFamily}
         fontSize={40}
         fontWeight={typography.heroTitle.fontWeight}
@@ -159,35 +136,28 @@ export function ProfileHero({ profile, theme }: ProfileHeroProps): React.JSX.Ele
       </text>
 
       <text
-        x={46}
-        y={138}
+        x={48}
+        y={116}
         fontFamily={typography.heroSubtitle.fontFamily}
-        fontSize={19}
-        fontWeight={typography.heroSubtitle.fontWeight}
+        fontSize={16.5}
+        fontWeight={400}
         fill={c.secondaryText}
       >
-        {profile.coreIdentity}
+        {`BSc (Hons) in AI Undergraduate · ${profile.institution}`}
       </text>
 
-      <line x1={46} y1={166} x2={524} y2={166} stroke={c.borderSubtle} strokeWidth={1} />
+      <line x1={48} y1={144} x2={520} y2={144} stroke={c.borderSubtle} strokeWidth={1} />
 
-      {/* Institutional & location metadata chips (dynamically sized to prevent overflow) */}
-      <g transform="translate(46, 184)">
-        <rect x={chip1X} y={0} width={degreeW} height={28} rx={5} fill={c.secondarySurface} stroke={c.borderSubtle} strokeWidth={1} />
-        <text x={chip1X + degreeW / 2} y={18} textAnchor="middle" fontFamily={chipStyle.fontFamily} fontSize={chipStyle.fontSize} fontWeight={500} fill={c.primaryText}>
-          {profile.degree}
-        </text>
-
-        <rect x={chip2X} y={0} width={orgW} height={28} rx={5} fill={c.primaryAccentSubtle} stroke={c.primaryAccent} strokeWidth={0.8} />
-        <text x={chip2X + orgW / 2} y={18} textAnchor="middle" fontFamily={chipStyle.fontFamily} fontSize={chipStyle.fontSize} fontWeight={600} fill={c.primaryAccent}>
-          {profile.organization}
-        </text>
-
-        <rect x={chip3X} y={0} width={locW} height={28} rx={5} fill={c.secondarySurface} stroke={c.borderSubtle} strokeWidth={1} />
-        <text x={chip3X + locW / 2} y={18} textAnchor="middle" fontFamily={chipStyle.fontFamily} fontSize={chipStyle.fontSize} fontWeight={500} fill={c.secondaryText}>
-          {profile.location}
-        </text>
-      </g>
+      <text
+        x={48}
+        y={174}
+        fontFamily={FONT_FAMILIES.sans}
+        fontSize={13.5}
+        fontWeight={500}
+        fill={c.primaryAccent}
+      >
+        Machine Intelligence · Intelligent Systems · Computational Intelligence
+      </text>
     </svg>
   );
 }

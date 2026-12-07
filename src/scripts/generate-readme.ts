@@ -172,7 +172,7 @@ export async function generateReadme(): Promise<string> {
   const templatePath = path.join(ROOT_DIR, 'README.template.md');
   const template = await fs.readFile(templatePath, 'utf8');
 
-  const heroAlt = `${profile.name} — ${profile.coreIdentity} ${profile.degree}, ${profile.institution}. ${profile.organization}, ${profile.location}.`;
+  const heroAlt = `${profile.name} — BSc (Hons) in AI Undergraduate, ${profile.institution}. Machine Intelligence, Intelligent Systems, Computational Intelligence.`;
   const bioParagraphs = [
     ...profile.bio,
     `Interactive portfolio: [${profile.portfolioUrl.replace(/^https?:\/\//, '')}](${profile.portfolioUrl})`,
