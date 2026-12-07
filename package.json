@@ -1,0 +1,33 @@
+{
+  "name": "denuwan392-profile",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Component-based academic and technical GitHub profile portfolio and static SVG generation pipeline for Denuwan Wijesinghe.",
+  "type": "module",
+  "scripts": {
+    "generate": "tsx src/scripts/generate-assets.ts && tsx src/scripts/generate-readme.ts",
+    "generate:assets": "tsx src/scripts/generate-assets.ts",
+    "generate:readme": "tsx src/scripts/generate-readme.ts",
+    "validate": "tsx src/scripts/validate-assets.ts",
+    "preview": "tsx src/scripts/generate-preview.ts",
+    "preview:serve": "tsx src/scripts/generate-preview.ts --serve",
+    "build": "npm run generate && npm run validate && npm run preview && npm run build:portfolio",
+    "build:portfolio": "vite build portfolio",
+    "dev:portfolio": "vite portfolio",
+    "test": "tsx --test tests/*.test.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "@vitejs/plugin-react": "^4.3.4",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.2",
+    "vite": "^6.0.5"
+  }
+}
