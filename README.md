@@ -11,7 +11,7 @@ My work examines how intelligent machines learn, reason, coordinate, and operate
 
 I study Artificial Intelligence at the University of Moratuwa and work on applied AI systems at WIWIS.AI, focusing on mathematical foundations, controlled experimentation, and measurable system behavior.
 
-Interactive academic portfolio (when GitHub Pages is enabled): [denuwan392.github.io/Denuwan392/](https://denuwan392.github.io/Denuwan392/)
+Interactive portfolio: [denuwan392.github.io/Denuwan392/](https://denuwan392.github.io/Denuwan392/)
 
 <p align="center">
 <picture>
@@ -56,7 +56,7 @@ Interactive academic portfolio (when GitHub Pages is enabled): [denuwan392.githu
 <a href="https://github.com/Denuwan392/cdaks_hardware_projects1">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/dark/project-weision.svg">
-  <img src="./assets/light/project-weision.svg" alt="WEISION (Intelligent Machines and Edge AI, 2025) An integrated system for vision-based produce identification, weight measurement and automated billing. Recognition: SLAAI Best AI Project Awards 2025 Finalist. Concepts: Computer vision, YOLOv8, Raspberry Pi, Sensors, Hardware integration. Public repository." width="418">
+  <img src="./assets/light/project-weision.svg" alt="WEISION (Intelligent Machines and Edge AI, 2025) An integrated system for vision-based produce identification, weight measurement and automated billing. Recognition: SLAAI AI Awards 2025 · Finalist. Concepts: Computer vision, YOLOv8, Raspberry Pi, Sensors, Hardware integration. Public repository." width="418">
 </picture>
 </a>
 </p>
@@ -216,7 +216,7 @@ Interactive academic portfolio (when GitHub Pages is enabled): [denuwan392.githu
 | [HomeOS](https://github.com/Agentrix-ComES/AGENTRIX26-TEAM39-Neural-Surge) | Autonomous Systems | AgentriX 2026 Finalist |
 | [Speaker Role Classification](https://github.com/Denuwan392/speaker-role-classifier) | Language Intelligence | Embla Software Innovation (Pvt) Ltd. |
 | [Smart Transit Companion](https://github.com/Denuwan392/SLAIC073_Synexis) | Multilingual Intelligence | Sri Lanka AI Challenge 2025 Finalist |
-| [WEISION](https://github.com/Denuwan392/cdaks_hardware_projects1) | Intelligent Machines and Edge AI | SLAAI Best AI Project Awards 2025 Finalist |
+| [WEISION](https://github.com/Denuwan392/cdaks_hardware_projects1) | Intelligent Machines and Edge AI | SLAAI AI Awards 2025 · Finalist |
 | [Leadership Expert System](https://github.com/Denuwan392/leadership_expert_system) | Knowledge Systems | Knowledge-based decision support using structured rule inference. |
 | [SpeechInSight](https://github.com/silham/Speach-Insight) | Speech & Language | Speech processing and structured analysis of meeting conversations. |
 | [Emergency Response Optimization](https://github.com/Denuwan392/multi_agent_emergency_response_optimization) | Multi-Agent Systems | Multi-agent coordination for dynamic emergency resource allocation. |

@@ -175,7 +175,7 @@ export async function generateReadme(): Promise<string> {
   const heroAlt = `${profile.name} — ${profile.coreIdentity} ${profile.degree}, ${profile.institution}. ${profile.organization}, ${profile.location}.`;
   const bioParagraphs = [
     ...profile.bio,
-    `Interactive academic portfolio (when GitHub Pages is enabled): [${profile.portfolioUrl.replace(/^https?:\/\//, '')}](${profile.portfolioUrl})`,
+    `Interactive portfolio: [${profile.portfolioUrl.replace(/^https?:\/\//, '')}](${profile.portfolioUrl})`,
   ].join('\n\n');
 
   const replacements: Record<string, string> = {

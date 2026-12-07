@@ -147,7 +147,7 @@ export const selectedProjects: readonly SelectedProject[] = [
       'Unifies on-device YOLOv8 produce classification on Raspberry Pi with load-cell weight sensing and an automated checkout pipeline.',
     illustration: 'edge-vision-scale',
     recognition: {
-      label: 'SLAAI Best AI Project Awards 2025 Finalist',
+      label: 'SLAAI AI Awards 2025 · Finalist',
       tier: 'finalist',
     },
     concepts: ['Computer vision', 'YOLOv8', 'Raspberry Pi', 'Sensors', 'Hardware integration'],
